@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7E4B9C642E8876B7008CC2C2 /* Petition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4B9C632E8876B7008CC2C2 /* Petition.swift */; };
+		7E4B9C662E887716008CC2C2 /* Petitions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4B9C652E887716008CC2C2 /* Petitions.swift */; };
+		7E4B9C682E887A58008CC2C2 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4B9C672E887A58008CC2C2 /* DetailViewController.swift */; };
 		7E5C7BB32E8492D9004E5168 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E5C7BB22E8492D9004E5168 /* AppDelegate.swift */; };
 		7E5C7BB52E8492D9004E5168 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E5C7BB42E8492D9004E5168 /* SceneDelegate.swift */; };
 		7E5C7BB72E8492D9004E5168 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E5C7BB62E8492D9004E5168 /* ViewController.swift */; };
@@ -16,6 +19,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		7E4B9C632E8876B7008CC2C2 /* Petition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Petition.swift; sourceTree = "<group>"; };
+		7E4B9C652E887716008CC2C2 /* Petitions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Petitions.swift; sourceTree = "<group>"; };
+		7E4B9C672E887A58008CC2C2 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 		7E5C7BAF2E8492D9004E5168 /* Project7.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Project7.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7E5C7BB22E8492D9004E5168 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		7E5C7BB42E8492D9004E5168 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -40,6 +46,9 @@
 		7E5C7BA62E8492D9004E5168 = {
 			isa = PBXGroup;
 			children = (
+				7E4B9C672E887A58008CC2C2 /* DetailViewController.swift */,
+				7E4B9C632E8876B7008CC2C2 /* Petition.swift */,
+				7E4B9C652E887716008CC2C2 /* Petitions.swift */,
 				7E5C7BB12E8492D9004E5168 /* Project7 */,
 				7E5C7BB02E8492D9004E5168 /* Products */,
 			);
@@ -139,8 +148,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				7E5C7BB72E8492D9004E5168 /* ViewController.swift in Sources */,
+				7E4B9C642E8876B7008CC2C2 /* Petition.swift in Sources */,
 				7E5C7BB32E8492D9004E5168 /* AppDelegate.swift in Sources */,
+				7E4B9C682E887A58008CC2C2 /* DetailViewController.swift in Sources */,
 				7E5C7BB52E8492D9004E5168 /* SceneDelegate.swift in Sources */,
+				7E4B9C662E887716008CC2C2 /* Petitions.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
