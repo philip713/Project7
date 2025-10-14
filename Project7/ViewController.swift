@@ -84,8 +84,10 @@ class ViewController: UITableViewController {
         let cancelAction = UIAlertAction(title: "cancel", style: .cancel)
         let submitAction = UIAlertAction(title: "submit", style: .default){(_) in
             if let inputTextField = ac.textFields?.first, let userInput = inputTextField.text, !userInput.isEmpty {
-                self.filteredPetitions = self.petitions.filter{$0.title.contains(userInput) || $0.body.contains(userInput)}
-                self.tableView.reloadData()
+                DispatchQueue.global(qos: .userInteractive).async{
+                    self.filteredPetitions = self.petitions.filter{$0.title.contains(userInput) || $0.body.contains(userInput)}
+                    self.tableView.performSelector(onMainThread: #selector(UITableView.reloadData), with: nil, waitUntilDone: false)
+                }
             } else {
                 print("no ionoput")
             }
@@ -94,5 +96,6 @@ class ViewController: UITableViewController {
         ac.addAction(cancelAction)
         self.present(ac,animated: true)
     }
+    
 }
 
